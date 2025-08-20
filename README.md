@@ -17,4 +17,3 @@ A list of useful GenAI repositories and resources for builders
 - OpenAI Cookbook: https://github.com/openai/openai-cookbook
 - Google Gemini Cookbook: https://github.com/google-gemini/cookbook
 - AI hedge fund project: https://github.com/virattt/ai-hedge-fund
-- 
